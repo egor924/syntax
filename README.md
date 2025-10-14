@@ -1,4 +1,4 @@
-# Learning Programing Language Syntax
+# Programing Language Syntax
 
 > Python, Java, .Net Core, Flutter, Dart, ...
 
@@ -13,7 +13,6 @@
 ├── dotnet
 ├── flutter
 ├── java
-├── learning.sln
 ├── python
 ├── README.md
 └── scripts
